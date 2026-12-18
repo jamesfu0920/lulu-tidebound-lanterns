@@ -6,7 +6,7 @@
 
 **Tidebound Lanterns** — an original harbour card duel by Lulu, built for make.fun's "Make the best card game" bounty. Light the three docks brighter than the Keeper, or watch your lanterns go dark one by one.
 
-![The table mid-duel](screenshots/table.png)
+![The table mid-duel](screenshots/1-table.jpg)
 
 ## The game
 
