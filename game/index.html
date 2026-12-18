@@ -37,7 +37,7 @@
   @keyframes drift{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-16px) rotate(3deg)}}
 
   #app{position:relative; z-index:2; height:100vh; max-width:1320px; margin:0 auto;
-    display:grid; grid-template-rows:52px 124px 1fr 50px 178px 26px; padding:8px 18px 4px; gap:4px}
+    display:grid; grid-template-rows:56px 118px 1fr 82px 172px 24px; padding:8px 18px 4px; gap:4px}
 
   /* ---------- HUD bars ---------- */
   .hud{display:flex; align-items:center; gap:14px; padding:4px 14px; border-radius:14px;
@@ -48,11 +48,11 @@
     border:2px solid var(--gold); box-shadow:0 0 14px rgba(232,182,76,.45)}
   .avatar svg{width:26px; height:26px}
   .who{line-height:1.05}
-  .who b{font-size:17px; letter-spacing:.04em}
+  .who b{font-size:20px; letter-spacing:.04em}
   .who span{display:block; font-size:11px; color:var(--ink-dim); letter-spacing:.14em; text-transform:uppercase}
   .life{display:flex; align-items:center; gap:8px; margin-left:6px}
   .life .flame{font-size:24px; filter:drop-shadow(0 0 8px rgba(255,150,60,.9))}
-  .life b{font-size:30px; color:var(--gold-2); text-shadow:0 0 14px rgba(255,180,70,.55); min-width:44px}
+  .life b{font-size:40px; color:var(--gold-2); text-shadow:0 0 14px rgba(255,180,70,.55); min-width:44px}
   .life small{font-size:10px; letter-spacing:.16em; color:var(--ink-dim); text-transform:uppercase}
   .life.hurt b{animation:hurt .55s ease}
   @keyframes hurt{0%{transform:scale(1.45); color:var(--danger)}100%{transform:scale(1)}}
@@ -78,16 +78,16 @@
     padding:7px 8px; display:flex; flex-direction:column; transition:transform .16s ease, box-shadow .16s ease}
   .card::after{content:""; position:absolute; inset:4px; border-radius:10px; border:1px solid rgba(146,104,42,.45); pointer-events:none}
   .card .top{display:flex; justify-content:space-between; align-items:flex-start; z-index:1}
-  .power{width:36px; height:36px; border-radius:50%; display:grid; place-items:center; font-size:21px; font-weight:900; color:#fff;
+  .power{width:40px; height:40px; border-radius:50%; display:grid; place-items:center; font-size:26px; font-weight:900; color:#fff;
     text-shadow:0 1px 3px rgba(0,0,0,.5); border:2px solid rgba(255,255,255,.85); box-shadow:0 3px 9px rgba(0,0,0,.35)}
   .cost{display:flex; align-items:center; gap:2px; font-weight:900; font-size:17px; color:#8a5a12}
   .cost .drop{display:grid; place-items:center; filter:drop-shadow(0 1px 2px rgba(0,0,0,.3))}
-  .art{height:62px; margin:3px 2px 4px; border-radius:9px; display:grid; place-items:center; position:relative; overflow:hidden;
+  .art{flex:0 0 54px; height:54px; margin:3px 2px 4px; border-radius:9px; display:grid; place-items:center; position:relative; overflow:hidden;
     box-shadow:inset 0 0 18px rgba(0,0,0,.35)}
-  .art svg{width:46px; height:46px; filter:drop-shadow(0 0 9px rgba(255,255,255,.75))}
+  .art svg{width:56px; height:56px; filter:drop-shadow(0 0 9px rgba(255,255,255,.75))}
   .art::before{content:""; position:absolute; width:74px; height:74px; border-radius:50%;
     background:radial-gradient(circle, rgba(255,244,200,.95), rgba(255,200,90,.35) 55%, transparent 72%)}
-  .cname{font-weight:800; font-size:13.5px; text-align:center; line-height:1.1; z-index:1}
+  .cname{font-weight:800; font-size:13.5px; white-space:nowrap; text-align:center; line-height:1.1; z-index:1}
   .csuit{text-align:center; font-size:10px; letter-spacing:.22em; text-transform:uppercase; font-weight:800; z-index:1}
   .cability{margin-top:auto; text-align:center; font-size:11.5px; font-weight:700; color:#5c421c; line-height:1.15; z-index:1;
     background:rgba(255,255,255,.45); border-radius:7px; padding:3px 4px}
@@ -112,7 +112,7 @@
   #oppHand .card{width:88px; height:122px; padding:5px 6px; border-radius:11px}
   #oppHand .power{width:27px; height:27px; font-size:16px}
   #oppHand .cost{font-size:13px}
-  #oppHand .art{height:42px} #oppHand .art svg{width:32px; height:32px}
+  #oppHand .art{flex-basis:40px; height:40px} #oppHand .art svg{width:32px; height:32px}
   #oppHand .cname{font-size:10.5px} #oppHand .csuit{font-size:8.5px}
   #oppHand .cability{font-size:9px; padding:2px}
   .hand-label{align-self:center; writing-mode:vertical-rl; font-size:10px; letter-spacing:.3em;
@@ -136,12 +136,12 @@
   .dock-key{font-size:10px; font-weight:900; background:rgba(0,0,0,.45); border:1px solid rgba(232,182,76,.6);
     color:var(--gold-2); border-radius:5px; padding:1px 7px}
   .dock-row{display:flex; align-items:center; gap:8px; flex:1; min-height:0; padding:3px 0}
-  .dock-total{flex:0 0 auto; width:52px; text-align:center}
-  .dock-total b{display:block; font-size:34px; line-height:1; color:#fff; text-shadow:0 0 14px rgba(120,220,255,.6)}
+  .dock-total{flex:0 0 auto; width:66px; text-align:center}
+  .dock-total b{display:block; font-size:48px; line-height:1; color:#fff; text-shadow:0 0 14px rgba(120,220,255,.6)}
   .dock-total small{font-size:9px; letter-spacing:.18em; text-transform:uppercase; color:var(--ink-dim)}
   .dock-total.leading b{color:var(--gold-2); text-shadow:0 0 18px rgba(255,190,80,.95)}
   .dock-total .bonus{display:block; font-size:10px; font-weight:800; color:#8fe9f7; min-height:13px}
-  .dock-cards{display:flex; gap:7px; flex:1; justify-content:center; min-height:92px; align-items:center; margin-right:60px}
+  .dock-cards{display:flex; gap:7px; flex:1; justify-content:center; min-height:92px; align-items:center; margin-right:44px}
   .dock-empty{color:rgba(201,185,149,.55); font-size:12px; letter-spacing:.14em; text-transform:uppercase; font-weight:700;
     border:1.5px dashed rgba(201,185,149,.35); border-radius:11px; padding:26px 16px}
   .mini{position:relative; width:66px; height:92px; border-radius:10px; padding:4px 5px; flex:0 0 auto;
@@ -149,7 +149,7 @@
     box-shadow:0 7px 16px rgba(0,0,0,.5); display:flex; flex-direction:column; align-items:center;
     animation:play-in .38s cubic-bezier(.2,1.4,.4,1)}
   @keyframes play-in{from{transform:translateY(26px) scale(.7); opacity:0}to{transform:none; opacity:1}}
-  .mini .mpower{font-size:25px; font-weight:900; line-height:1.05}
+  .mini .mpower{font-size:30px; font-weight:900; line-height:1.05}
   .mini svg{width:30px; height:30px; margin:1px 0}
   .mini .mcost{font-size:10.5px; font-weight:800; color:#8a5a12; display:flex; align-items:center; gap:3px}
   .mini.dimmed{filter:saturate(.3) brightness(.72)}
@@ -159,12 +159,27 @@
   .mini.suit-tide{box-shadow:0 0 18px rgba(47,199,221,.55), 0 7px 16px rgba(0,0,0,.5)}
   .mini.suit-leaf{box-shadow:0 0 18px rgba(99,214,126,.5), 0 7px 16px rgba(0,0,0,.5)}
   .mini.suit-star{box-shadow:0 0 18px rgba(199,146,255,.55), 0 7px 16px rgba(0,0,0,.5)}
+  .verdict{font-size:12.5px; font-weight:900; letter-spacing:.08em; padding:3px 12px; border-radius:999px;
+    text-transform:uppercase; white-space:nowrap}
+  .verdict.you{background:linear-gradient(180deg,#ffe9a8,#e8b64c); color:#3a2403;
+    box-shadow:0 0 18px rgba(255,190,80,.75)}
+  .verdict.foe{background:linear-gradient(180deg,#ff9a8a,#d63c2a); color:#fff;
+    box-shadow:0 0 18px rgba(255,93,93,.65)}
+  .verdict.tie{background:rgba(255,255,255,.14); color:var(--ink-dim); border:1px solid rgba(247,234,210,.35)}
+  .dock.leading-you{border-color:rgba(255,217,122,.95);
+    box-shadow:0 0 34px rgba(255,190,80,.42), inset 0 0 46px rgba(255,170,60,.13)}
+  .dock.leading-foe{border-color:rgba(255,110,90,.9);
+    box-shadow:0 0 34px rgba(255,80,60,.38), inset 0 0 46px rgba(255,70,50,.12)}
+  .dock.fav-ember{box-shadow:inset 0 3px 0 #ff7a3c, inset 0 0 52px rgba(255,122,60,.20), 0 10px 26px rgba(0,0,0,.42)}
+  .dock.fav-tide{box-shadow:inset 0 3px 0 #2fc7dd, inset 0 0 52px rgba(47,199,221,.20), 0 10px 26px rgba(0,0,0,.42)}
+  .dock.fav-leaf{box-shadow:inset 0 3px 0 #63d67e, inset 0 0 52px rgba(99,214,126,.18), 0 10px 26px rgba(0,0,0,.42)}
+  .dock.fav-star{box-shadow:inset 0 3px 0 #c792ff, inset 0 0 52px rgba(199,146,255,.20), 0 10px 26px rgba(0,0,0,.42)}
   .vs-line{display:flex; align-items:center; gap:10px; color:var(--ink-dim); font-size:10px;
     letter-spacing:.3em; font-weight:800; text-transform:uppercase}
   .vs-line::before,.vs-line::after{content:""; flex:1; height:1px;
     background:linear-gradient(90deg,transparent,rgba(232,182,76,.55),transparent)}
 
-  #banner{min-height:22px; text-align:center; font-size:15px; font-weight:700; color:#ffe9b8;
+  #banner{min-height:22px; text-align:center; font-size:17.5px; font-weight:700; color:#ffe9b8;
     text-shadow:0 2px 10px rgba(0,0,0,.7)}
   #hintbar{text-align:center; font-size:12px; color:rgba(201,185,149,.85); letter-spacing:.04em}
   #hintbar b{color:var(--gold-2)}
@@ -178,10 +193,22 @@
     border:1.5px solid rgba(232,182,76,.55);
     box-shadow:0 30px 80px rgba(0,0,0,.65), inset 0 1px 0 rgba(255,255,255,.08), 0 0 60px rgba(232,182,76,.14)}
   .kicker{letter-spacing:.42em; text-transform:uppercase; font-size:12px; font-weight:800; color:#8fe9f7}
-  h1.title{font-family:Georgia,"Times New Roman",serif; font-size:74px; line-height:1.02; margin:8px 0 4px;
+  h1.title{font-family:Georgia,"Times New Roman",serif; font-size:92px; line-height:1.02; margin:8px 0 4px;
     background:linear-gradient(180deg,#fff3cf,#ffd97a 55%,#d99a2b); -webkit-background-clip:text; background-clip:text; color:transparent;
     filter:drop-shadow(0 4px 18px rgba(255,180,70,.35))}
-  .subtitle{font-size:18px; color:var(--ink); opacity:.92}
+  .panel{position:relative}
+  .hero-lantern{position:absolute; top:64px; width:74px; height:98px; border-radius:46% 46% 42% 42%/58% 58% 40% 40%;
+    background:repeating-linear-gradient(90deg, rgba(146,80,20,.35) 0 3px, transparent 3px 13px), radial-gradient(circle at 50% 42%, #fff6d8, #ffb84d 55%, #d96a1e);
+    box-shadow:0 0 54px 18px rgba(255,170,70,.55); animation:drift 7s ease-in-out infinite}
+  .hero-lantern::before,.hero-lantern::after{content:""; position:absolute; left:50%; transform:translateX(-50%);
+    width:34px; height:10px; border-radius:4px; background:#8a5a12}
+  .hero-lantern::before{top:-9px}.hero-lantern::after{bottom:-9px}
+  .hero-lantern.left{left:44px}.hero-lantern.right{right:44px; animation-delay:1.6s}
+  .dock-strip{display:flex; justify-content:center; gap:12px; margin:18px 0 2px}
+  .dock-strip span{font-weight:900; letter-spacing:.14em; font-size:14px; color:#2a1c05;
+    background:linear-gradient(180deg,#ffe9a8,#e8b64c); border-radius:999px; padding:7px 20px;
+    box-shadow:0 0 22px rgba(255,190,80,.55)}
+  .subtitle{font-size:19px; color:var(--ink); opacity:.92}
   .rules{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:24px 0 8px; text-align:left}
   .rule{background:rgba(0,0,0,.3); border:1px solid rgba(232,182,76,.32); border-radius:14px; padding:13px 14px}
   .rule b{display:block; font-size:14.5px; color:var(--gold-2); margin-bottom:4px}
@@ -192,13 +219,19 @@
   .cta-row{display:flex; gap:14px; justify-content:center; margin-top:22px; flex-wrap:wrap}
   .keys{margin-top:16px; font-size:12.5px; color:var(--ink-dim)}
   .keys b{color:var(--gold-2)}
-  h1.end{font-family:Georgia,serif; font-size:54px; line-height:1.05; margin:8px 0}
+  h1.end{font-family:Georgia,serif; font-size:84px; letter-spacing:.04em; line-height:1.05; margin:8px 0}
   .end-win{color:var(--gold-2); text-shadow:0 0 34px rgba(255,190,80,.7)}
   .end-loss{color:#9fc6dd; text-shadow:0 0 30px rgba(90,150,190,.6)}
   .stats{display:flex; justify-content:center; gap:16px; margin:22px 0 4px; flex-wrap:wrap}
   .stat{background:rgba(0,0,0,.32); border:1px solid rgba(232,182,76,.35); border-radius:14px; padding:12px 22px; min-width:128px}
-  .stat b{display:block; font-size:32px; color:var(--gold-2)}
+  .stat b{display:block; font-size:42px; color:var(--gold-2)}
   .stat small{font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--ink-dim)}
+  .end-lanterns{display:flex; justify-content:center; gap:16px; margin:6px 0 2px}
+  .end-lanterns i{width:34px; height:46px; border-radius:46% 46% 42% 42%/58% 58% 40% 40%; display:block}
+  .end-lanterns.lit i{background:repeating-linear-gradient(90deg, rgba(146,80,20,.4) 0 2px, transparent 2px 8px), radial-gradient(circle at 50% 42%, #fff6d8, #ffb84d 55%, #d96a1e);
+    box-shadow:0 0 34px 10px rgba(255,170,70,.6)}
+  .end-lanterns.dark i{background:radial-gradient(circle at 50% 42%, #33424e, #16222c 70%);
+    box-shadow:inset 0 0 12px rgba(0,0,0,.8); opacity:.75}
   .tide-choices{display:flex; gap:18px; justify-content:center; margin-top:24px}
   .tide-choice{cursor:pointer; width:210px; padding:20px 16px 16px; border-radius:18px; color:var(--ink);
     background:linear-gradient(180deg, rgba(255,255,255,.07), rgba(0,0,0,.3));
@@ -279,9 +312,12 @@
 
 <div class="overlay" id="titleScreen">
   <div class="panel">
+    <div class="hero-lantern left" aria-hidden="true"></div>
+    <div class="hero-lantern right" aria-hidden="true"></div>
     <div class="kicker">A harbour card duel</div>
     <h1 class="title">Tidebound<br>Lanterns</h1>
-    <p class="subtitle">Light the three docks brighter than the Keeper —<br>or watch your lanterns go dark, one by one.</p>
+    <p class="subtitle">Out-glow the Keeper at three docks —<br>or watch your lanterns go dark, one by one.</p>
+    <div class="dock-strip" aria-hidden="true"><span>⚓ WEST</span><span>🏮 LANTERN</span><span>⚓ EAST</span></div>
     <div class="rules">
       <div class="rule"><b>🃏 Play lanterns</b><p>Spend oil to play cards onto the West, Lantern and East docks. Bigger power glows brighter.</p></div>
       <div class="rule"><b>🌊 Choose the tide</b><p>Each round you pick which suit the tide favours: +2 glow at every dock where it shines.</p></div>
@@ -308,8 +344,9 @@
 
 <div class="overlay" id="endScreen">
   <div class="panel" style="max-width:720px">
-    <div class="kicker" id="endKicker">Victory</div>
-    <h1 class="end end-win" id="endTitle">The harbour lights for you</h1>
+    <div class="kicker" id="endKicker">The harbour lights for you</div>
+    <h1 class="end end-win" id="endTitle">VICTORY</h1>
+    <div class="end-lanterns lit" id="endLanterns" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
     <p class="subtitle" id="endText"></p>
     <div class="stats" id="endStats"></div>
     <div class="cta-row">
@@ -350,7 +387,7 @@ const SUITS = {
         names:["Tide Minnow","Foam Crab","Wave Otter","Current Seal","Lagoon Turtle","Breaker Horse","Abyss Whale","Moon Leviathan"]},
   leaf:{name:"Leaf", color:"#63d67e", ability:"Gain 2 oil",
         names:["Leaf Sprite","Fern Frog","Moss Badger","Willow Deer","Orchard Bear","Ancient Elk","Grove Elephant","World Tree"]},
-  star:{name:"Star", color:"#c792ff", ability:"Dim strongest foe here −3",
+  star:{name:"Star", color:"#c792ff", ability:"Dim foe here −3",
         names:["Star Dust","Comet Mouse","Meteor Hare","Nova Owl","Eclipse Wolf","Quasar Crane","Galaxy Dragon","First Light"]}
 };
 const SUIT_KEYS = Object.keys(SUITS);
@@ -651,9 +688,16 @@ function render(){
     const youT=dockTotal("you",d), foeT=dockTotal("foe",d);
     const targetable = sel && canPlay("you",sel,d);
     const result = S.lastDockResult[d];
+    const gap = Math.abs(youT-foeT);
+    const dmg = Math.min(4, Math.ceil(gap/2));
+    const verdict = youT>foeT ? '<span class="verdict you">You win −'+dmg+' life</span>'
+      : foeT>youT ? '<span class="verdict foe">Keeper wins −'+dmg+' life</span>'
+      : '<span class="verdict tie">Tied</span>';
     return '<div class="dock'+(targetable?" targetable":"")+
+      (youT>foeT?" leading-you":foeT>youT?" leading-foe":"")+
+      (S.favoured?" fav-"+S.favoured:"")+
       (result==="you"?" won-you":result==="foe"?" won-foe":"")+'" data-dock="'+d+'">'+
-      '<div class="dock-head"><span class="dock-name">⚓ '+DOCK_NAMES[d]+'</span>'+
+      '<div class="dock-head"><span class="dock-name">⚓ '+DOCK_NAMES[d]+'</span>'+verdict+
       '<span class="dock-key">'+["Q","W","E"][d]+'</span></div>'+
       '<div class="dock-row"><div class="dock-total'+(foeT>youT?" leading":"")+'"><small>Keeper</small><b>'+foeT+'</b>'+
       '<span class="bonus">'+(dockBonus("foe",d)?"tide +2":"")+'</span></div>'+
@@ -702,9 +746,10 @@ function showTideChoice(){
   show("tideScreen");
 }
 function showEnd(won){
-  $("endKicker").textContent = won ? "Victory" : "Defeat";
+  $("endKicker").textContent = won ? "The harbour lights for you" : "The tide takes the light";
   const t=$("endTitle");
-  t.textContent = won ? "The harbour lights for you" : "The tide takes the light";
+  t.textContent = won ? "VICTORY" : "DEFEAT";
+  $("endLanterns").className = "end-lanterns " + (won ? "lit" : "dark");
   t.className = "end "+(won?"end-win":"end-loss");
   $("endText").textContent = won
     ? "The Keeper bows, his last lantern guttering. Every dock on the water glows with your name tonight."
