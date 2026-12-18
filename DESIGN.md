@@ -27,3 +27,11 @@ Balance was checked by auto-playing full games in a real browser: a greedy
 bot won 3 of 4 games against the regular Keeper in 4–5 rounds with close
 life totals, after dock damage was softened to half the gap (cap 4) and
 starting life raised to 30.
+
+## V2 (same evening, second entry)
+Lulu + Lumei scored five visual variants for pairwise screenshot judging
+(thumbnail legibility: huge numbers, story in one glance). Winners shipped:
+dock verdict ribbons (YOU WIN −2 LIFE / KEEPER WINS / TIED) with projected
+damage, favoured-suit tint on every dock, bigger life/dock totals, hero
+lanterns + dock strip on the title, and huge VICTORY/DEFEAT end screens with
+lit vs dark lantern rows. Rules and balance unchanged.
